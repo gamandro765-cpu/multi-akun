@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.rf7.simplemulti"
+    android:versionCode="4"
+    android:versionName="1.0.3">
+
+    <uses-sdk android:minSdkVersion="28" android:targetSdkVersion="34" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:theme="@style/AppTheme">
+        <activity
+            android:name=".MenuActivity"
+            android:exported="true"
+            android:configChanges="orientation|screenSize|keyboardHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot01Activity"
+            android:exported="false"
+            android:process=":acct01"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot02Activity"
+            android:exported="false"
+            android:process=":acct02"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot03Activity"
+            android:exported="false"
+            android:process=":acct03"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot04Activity"
+            android:exported="false"
+            android:process=":acct04"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot05Activity"
+            android:exported="false"
+            android:process=":acct05"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot06Activity"
+            android:exported="false"
+            android:process=":acct06"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot07Activity"
+            android:exported="false"
+            android:process=":acct07"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot08Activity"
+            android:exported="false"
+            android:process=":acct08"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot09Activity"
+            android:exported="false"
+            android:process=":acct09"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot10Activity"
+            android:exported="false"
+            android:process=":acct10"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot11Activity"
+            android:exported="false"
+            android:process=":acct11"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot12Activity"
+            android:exported="false"
+            android:process=":acct12"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot13Activity"
+            android:exported="false"
+            android:process=":acct13"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot14Activity"
+            android:exported="false"
+            android:process=":acct14"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot15Activity"
+            android:exported="false"
+            android:process=":acct15"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot16Activity"
+            android:exported="false"
+            android:process=":acct16"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot17Activity"
+            android:exported="false"
+            android:process=":acct17"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot18Activity"
+            android:exported="false"
+            android:process=":acct18"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot19Activity"
+            android:exported="false"
+            android:process=":acct19"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot20Activity"
+            android:exported="false"
+            android:process=":acct20"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot21Activity"
+            android:exported="false"
+            android:process=":acct21"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot22Activity"
+            android:exported="false"
+            android:process=":acct22"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot23Activity"
+            android:exported="false"
+            android:process=":acct23"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot24Activity"
+            android:exported="false"
+            android:process=":acct24"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot25Activity"
+            android:exported="false"
+            android:process=":acct25"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot26Activity"
+            android:exported="false"
+            android:process=":acct26"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot27Activity"
+            android:exported="false"
+            android:process=":acct27"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot28Activity"
+            android:exported="false"
+            android:process=":acct28"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot29Activity"
+            android:exported="false"
+            android:process=":acct29"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot30Activity"
+            android:exported="false"
+            android:process=":acct30"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot31Activity"
+            android:exported="false"
+            android:process=":acct31"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot32Activity"
+            android:exported="false"
+            android:process=":acct32"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot33Activity"
+            android:exported="false"
+            android:process=":acct33"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot34Activity"
+            android:exported="false"
+            android:process=":acct34"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot35Activity"
+            android:exported="false"
+            android:process=":acct35"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot36Activity"
+            android:exported="false"
+            android:process=":acct36"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot37Activity"
+            android:exported="false"
+            android:process=":acct37"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot38Activity"
+            android:exported="false"
+            android:process=":acct38"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot39Activity"
+            android:exported="false"
+            android:process=":acct39"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot40Activity"
+            android:exported="false"
+            android:process=":acct40"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot41Activity"
+            android:exported="false"
+            android:process=":acct41"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot42Activity"
+            android:exported="false"
+            android:process=":acct42"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot43Activity"
+            android:exported="false"
+            android:process=":acct43"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot44Activity"
+            android:exported="false"
+            android:process=":acct44"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot45Activity"
+            android:exported="false"
+            android:process=":acct45"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot46Activity"
+            android:exported="false"
+            android:process=":acct46"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot47Activity"
+            android:exported="false"
+            android:process=":acct47"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot48Activity"
+            android:exported="false"
+            android:process=":acct48"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot49Activity"
+            android:exported="false"
+            android:process=":acct49"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity
+            android:name=".Slot50Activity"
+            android:exported="false"
+            android:process=":acct50"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+    </application>
+</manifest>
