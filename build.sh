@@ -1,5 +1,5 @@
 #!/bin/bash
-# Build Multi Akun Simpel (com.rf7.simplemulti) dengan plain javac/aapt2.
+# Build Multi Akun (com.rf7.simplemulti) dengan plain javac/aapt2.
 # Jalankan dari direktori proyek:  bash build.sh
 set -e
 export PATH="$HOME/workspace/tools/android/jdk-17/bin:$PATH"
@@ -8,7 +8,7 @@ JDK="$HOME/workspace/tools/android/jdk-17"
 SDK="$HOME/workspace/tools/android/sdk"
 BT="$SDK/build-tools/34.0.0"
 ANDROID_JAR="$SDK/platforms/android-34/android.jar"
-APP_NAME="rf7-multi-akun-simpel-1.0.3.apk"
+APP_NAME="rf7-multi-akun-1.0.6.apk"
 
 cd "$ROOT"
 echo "== gen slot activities + manifest =="

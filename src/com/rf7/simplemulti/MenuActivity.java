@@ -6,7 +6,7 @@ import android.os.Bundle;
 import android.view.View;
 import android.widget.Toast;
 
-/** Layar menu utama: pilih Multi Akun atau Chat Muse (Coming Soon). */
+/** Layar menu utama: Multi Akun, Monitor, Chat Muse (Coming Soon), atau Siaran. */
 public class MenuActivity extends Activity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -18,11 +18,23 @@ public class MenuActivity extends Activity {
                 startActivity(new Intent(MenuActivity.this, MainActivity.class));
             }
         });
+        findViewById(R.id.menu_monitor).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                startActivity(new Intent(MenuActivity.this, MonitorActivity.class));
+            }
+        });
         findViewById(R.id.menu_chat_muse).setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
                 Toast.makeText(MenuActivity.this, "Coming Soon",
                         Toast.LENGTH_SHORT).show();
+            }
+        });
+        findViewById(R.id.menu_siaran).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                startActivity(new Intent(MenuActivity.this, SiaranActivity.class));
             }
         });
     }

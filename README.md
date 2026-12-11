@@ -1,12 +1,46 @@
-# Multi Akun Simpel
+# Multi Akun
 
-APK Android multi-akun SIMPEL, dibuat baru dari nol (bukan RF7 Multi Account).
+APK Android multi-akun, dibuat baru dari nol (bukan RF7 Multi Account).
 
 - Package: `com.rf7.simplemulti`
-- Label: Multi Akun Simpel
-- Version: 1.0.3 (versionCode 4)
+- Label: Multi Akun
+- Version: 1.0.6 (versionCode 7)
 - minSdk 28 (Android 9+), targetSdk 34
 - Tema navy (`#0A1F44`) di semua layar, tanpa iklan, ringan (~110 KB)
+
+## Perubahan 1.0.6
+
+- Nama aplikasi berubah dari "Multi Akun Simpel" menjadi "Multi Akun" (label
+  launcher, judul menu, dan README). Package tetap `com.rf7.simplemulti`
+  supaya update menimpa versi lama tanpa menghapus data login.
+- Baru: kartu Monitor keempat di baris menu, di antara "Multi Akun" dan
+  "Chat Muse" (urutan: Multi Akun | Monitor | Chat Muse | Siaran). Mengetuk
+  kartu Monitor membuka layar Monitor — bar RAM (terpakai dari total +
+  persentase, dari ActivityManager.MemoryInfo) dan bar penyimpanan internal
+  (terpakai dari total + persentase, dari StatFs). Angka diperbarui setiap
+  kali layar Monitor ditampilkan (onResume). Supaya 4 kartu muat, judul kartu
+  13sp, teks kecil 10sp, padding kartu 8dp.
+
+## Perubahan 1.0.5
+
+- Menu utama sekarang tiga kartu berdampingan secara horizontal: "Multi Akun",
+  "Chat Muse" (Coming Soon), dan "Siaran". Judul 15sp, teks kecil 11sp supaya
+  ketiga kartu tetap terbaca di layar HP.
+- Baru: Siaran — kirim satu pesan yang sama ke chat Muse di beberapa akun Muse
+  yang dipilih (checkbox, tombol "Pilih semua", progres + ringkasan
+  "Terkirim: X, Gagal: Y" per akun). Tiap akun dibuka satu per satu di
+  activity slot-nya sendiri (cookie login akun itu), di balik overlay
+  "Mengirim...", lalu pesan dimasukkan ke komposer dan dikirim lewat
+  JavaScript. Tanpa foreground service; layar Siaran harus tetap terbuka
+  sampai selesai.
+
+## Perubahan 1.0.4
+
+- Dua kartu menu di layar utama sekarang berdampingan secara horizontal
+  (kiri-kanan), bukan lagi menurun atas-bawah. Judul 17sp, teks kecil 12sp,
+  lencana "Coming Soon" pindah ke bawah judul supaya tidak terpotong di kartu
+  yang lebih sempit. Perilaku tetap sama: "Multi Akun" membuka daftar akun,
+  "Chat Muse" hanya menampilkan pesan "Coming Soon".
 
 ## Perubahan 1.0.3
 
@@ -38,7 +72,12 @@ APK Android multi-akun SIMPEL, dibuat baru dari nol (bukan RF7 Multi Account).
 - Ketuk akun untuk membuka, tekan lama untuk Buka / Ubah Akun / Hapus Akun.
 - Tiap pilihan situs menampilkan logonya (favicon dibundel di `res/drawable/logo_*.png`,
   diambil dengan `fetch_logos.py`). Kalau logo tidak ada, tampil huruf di kotak warna.
-- Tanpa Muse Talk, tanpa baca token, tanpa Broadcast, tanpa Monitor, tanpa Sesi,
+- Siaran: pilih beberapa akun Muse, tulis satu pesan, kirim ke chat Muse di
+  tiap akun yang dipilih (lihat "Perubahan 1.0.5").
+- Monitor: layar RAM dan penyimpanan internal (bar + persentase), dibuka
+  dari kartu Monitor di menu utama, diperbarui setiap kali layar ditampilkan
+  (lihat "Perubahan 1.0.6").
+- Tanpa Muse Talk, tanpa baca token, tanpa Sesi,
   tanpa jendela mengambang, tanpa notifikasi.
 
 ## Daftar situs
@@ -58,7 +97,7 @@ plain `javac`/`aapt2`/`d8` (tanpa Gradle/Kotlin). `gen_slots.py` menghasilkan
 50 activity slot + `AndroidManifest.xml` dari template. `make_icon.py` membuat
 ikon launcher. `fetch_logos.py` mengunduh favicon tiap situs.
 
-Hasil: `~/workspace/your_files/rf7-multi-akun-simpel-1.0.3.apk`
+Hasil: `~/workspace/your_files/rf7-multi-akun-1.0.6.apk`
 
 ## Keystore
 
@@ -76,3 +115,9 @@ menghapus data login akun.
 - Login Zoyalink pakai email/password (tombol "Masuk dengan Google" tidak berfungsi
   di WebView).
 - WhatsApp Web / Telegram Web di WebView HP kadang minta verifikasi tambahan.
+- Siaran mengirim ke chat Muse yang sedang terbuka di tiap akun (tidak bisa
+  memilih chat tertentu). Akun harus sudah login ke Muse; kalau belum login,
+  pengiriman akun itu gagal ("belum login"). Verifikasi hanya komposer kosong
+  setelah kirim — "tidak terverifikasi" kadang berarti pesan sudah terkirim
+  tapi komposer tidak kosong; cek chat-nya. Layar Siaran harus tetap terbuka
+  sampai selesai (tanpa foreground service).
